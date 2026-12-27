@@ -274,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2269-find-the-k-beauty-of-a-number](https://github.com/krishnapatil1412-lab/DSA-Journey/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/krishnapatil1412-lab/DSA-Journey/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/krishnapatil1412-lab/DSA-Journey/tree/master/3992-rearrange-string-to-avoid-character-pair) |
+| [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/krishnapatil1412-lab/DSA-Journey/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 ## Sliding Window
 |  |
 | ------- |
@@ -299,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/krishnapatil1412-lab/DSA-Journey/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/krishnapatil1412-lab/DSA-Journey/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/krishnapatil1412-lab/DSA-Journey/tree/master/3411-maximum-subarray-with-equal-products) |
+| [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/krishnapatil1412-lab/DSA-Journey/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 ## Trie
 |  |
 | ------- |
@@ -525,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/krishnapatil1412-lab/DSA-Journey/tree/master/2970-count-the-number-of-incremovable-subarrays-i) |
 | [3132-find-the-integer-added-to-array-ii](https://github.com/krishnapatil1412-lab/DSA-Journey/tree/master/3132-find-the-integer-added-to-array-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/krishnapatil1412-lab/DSA-Journey/tree/master/3411-maximum-subarray-with-equal-products) |
+| [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/krishnapatil1412-lab/DSA-Journey/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 ## Number Theory
 |  |
 | ------- |
